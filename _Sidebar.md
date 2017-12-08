@@ -1,7 +1,4 @@
 ### [Startseite](Home)
-- [allgemeine Funktionsübersicht](Funktionsübersicht)
-  - [direkte HTTP-Steuerung](Direkte_HTTP_Steuerung)
-  - [UDP-Steuerung](UDP_Steuerung)
 - Verbindung mit dem PC herstellen
   - [Sonoff Dual](Dual_FTDI)
   - [HVIO](HVIO_FTDI)
@@ -11,3 +8,5 @@
 - Einbindung ins Smarthome
   - [HomeMatic](Homematic)
   - [Loxone](Loxone)
+- [HTTP-Steuerung](HTTP_Steuerung)
+- [UDP-Steuerung](UDP_Steuerung)
