@@ -1,0 +1,13 @@
+### [Startseite](Home)
+- [allgemeine Funktionsübersicht](Funktionsübersicht)
+  - [direkte HTTP-Steuerung](Direkte_HTTP_Steuerung)
+  - [UDP-Steuerung](UDP_Steuerung)
+- Verbindung mit dem PC herstellen
+  - [Sonoff Dual](Dual_FTDI)
+  - [HVIO](HVIO_FTDI)
+- [initiales Flashen der Firmware](Flashen_der_Firmware)
+- [Updates Over-the-air](Flash_OTA)
+- [(Erst-)Konfiguration](Konfiguration)
+- Einbindung ins Smarthome
+  - [HomeMatic](Homematic)
+  - [Loxone](Loxone)
