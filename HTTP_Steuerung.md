@@ -1,0 +1,7 @@
+| Befehl | Aufruf<br>`http://<ip>/...` |
+|----------|:-------------:|
+schalten | `set?ch=Kanal&state=Zustand`<br>`Kanal`= `1` oder `2`<br>`Zustand`=`1`(EIN) oder `0`(AUS)
+Status abfragen | `getState`
+Gerät neustarten | `reboot`
+Gerät neustarten<br>und in den Konfigurationsmodus versetzen | `bootConfigMode`
+
