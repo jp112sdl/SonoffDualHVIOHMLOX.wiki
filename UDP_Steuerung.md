@@ -3,30 +3,19 @@
 
 | Befehl | Zeichenfolge |
 |----------|:-------------:|
-Relais ausschalten | `0`
-einschalten | `1`
-einschalten<br>(mit Timer) | `1?t=xx`<br>`xx` = Einschaltdauer in Sekunden
-umschalten | `2`
+Relais 1 ausschalten | `10`
+Relais 1 einschalten | `11`
+Relais 1 toggle | `12`
+Relais 2 ausschalten | `20`
+Relais 2 einschalten | `21`
+Relais 2 toggle | `22`
 Gerät neustarten | `reboot`
 Gerät neustarten<br>und in den Konfigurationsmodus versetzen | `bootConfigMode`
 
-Der Timer kann auch nachträglich gesetzt werden, wenn das Gerät bereits eingeschaltet ist.
-
-Ein Timer-Wert von `0` deaktiviert den Timer und schaltet das Gerät dauerhaft ein.
-
 Beispielaufrufe in der Linux-Shell mit socat:
 
-Gerät einschalten:
-`echo "1" | socat - udp-sendto:<ip>:6676`
+Relais 1 einschalten:
+`echo "11" | socat - udp-sendto:<ip>:6624`
 
-Gerät 10 Sekunden einschalten:
-`echo "1?t=10" | socat - udp-sendto:<ip>:6676`
-
-Gerät ausschalten:
-`echo "0" | socat - udp-sendto:<ip>:6676`
-<br><br><br>
-**Es ist auch möglich, ALLE Sonoff zu schalten:**
-
-`echo "0" | socat - UDP4-DATAGRAM:192.168.178.255:6676,broadcast,range=192.168.178.0/24`
-
-=> schaltet alle Sonoff im Subnetz 192.168.178.0/24 aus
+Relais 2 ausschalten:
+`echo "20" | socat - udp-sendto:<ip>:6624`
