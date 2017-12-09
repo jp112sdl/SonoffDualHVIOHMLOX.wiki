@@ -10,8 +10,9 @@
 ![cuxddev](https://github.com/jp112sdl/SonoffDualHVIOHMLOX/blob/master/Images/CCU_CUxD_anlegen.png)    
   
 ### Wichtig: Damit die Rückmeldung (Gerät -> HomeMatic) korrekt funktioniert, müssen nun 2 Kanäle des CUxD-Schalters umbenannt werden.<br>Die Namen müssen lauten: Gerätename:1 und Gerätename:2
-<br>
-Beispiel: Wurde in der Gerätekonfiguration der Name des Sonoff Dual / HVIO mit "Dual1" bezeichnet, so müssen die beiden CUxD Schalterkanäle Dual1:1 und Dual1:2 lauten.
+
+
+Beispiel: Wurde in der Gerätekonfiguration der Name des Sonoff Dual / HVIO mit **Dual1** bezeichnet, so müssen die beiden CUxD Schalterkanäle **Dual1:1** und **Dual1:2** lauten.
 
 ![cuxddevname](https://github.com/jp112sdl/SonoffDualHVIOHMLOX/blob/master/Images/Geraetekanalbenennung.png)  
 
