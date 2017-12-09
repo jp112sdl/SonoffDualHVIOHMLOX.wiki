@@ -11,3 +11,5 @@
 ![ftdi_connect](https://github.com/jp112sdl/SonoffDualHVIOHMLOX/blob/master/Images/wiring_ftdi_hvio.jpg)
 
 ### Um den ESP des HVIO in den Flash Modus zu versetzen, müssen die beiden Pads mit der Bezeichnung "Flash" auf der Platine miteinander verbunden werden. Erst dann die Spannung anlegen!
+
+_Die abgebildete Tischdecke ich nicht zwingend erforderlich._
