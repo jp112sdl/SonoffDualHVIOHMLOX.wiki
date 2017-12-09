@@ -20,13 +20,9 @@ Nach einem Klick auf "DualSwitch konfigurieren" öffnet sich die Konfigurationss
 Auf der Konfigurationsseite sind folgende Angaben zu machen (je nach Modell und Smarthome-System):
   - **SSID** (kann auch oben angeklickt werden)
   - **WLAN**-Sicherheitsschlüssel
+  - **Modell** `Sonoff Dual` oder `HVIO`
   - **IP der CCU2** (HomeMatic) oder des **MiniServers** (Loxone)
-  - **Sonoff Gerätename** (muss **identisch** sein mit dem **Namen des CUxD-Geräts** in HomeMatic) 
+  - **Gerätename** (muss **identisch** sein mit dem **Namen des CUxD-Geräts** in HomeMatic) 
   - **Backend** eingesetztes Smarthome-System
   - **Loxone:**
     - **UDP-Port**
-
-
-<br><br>_Links HomeMatic, rechts Loxone:_
-
-<img src="https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/wm_hm.png" width="300"><img src="https://github.com/jp112sdl/SonoffDualShutterHMLOX/blob/master/Images/wm_lox.png" width="300">
