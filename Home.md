@@ -1,6 +1,6 @@
 # Willkommen im SonoffDualHVIOHMLOX wiki!
 <img src="https://luani.de/content/uploads/2016/04/ESPIO-Beitrag-768x767.jpg" width=300>
-<img src="http://sonoff.itead.cc/images/dual2.jpg" width=400>
+<img src="http://sonoff.itead.cc/images/dual2.jpg" width=300>
 
 ## Die Idee
 
