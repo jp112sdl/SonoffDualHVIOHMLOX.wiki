@@ -1,6 +1,7 @@
 ### [Startseite](Home)
 - Verbindung mit dem PC herstellen
   - [Sonoff Dual](Dual_FTDI)
+  - [Sonoff Dual R2](DualR2_FTDI)
   - [HVIO](HVIO_FTDI)
 - [initiales Flashen der Firmware](Flashen_der_Firmware)
 - [Updates Over-the-air](Flash_OTA)
