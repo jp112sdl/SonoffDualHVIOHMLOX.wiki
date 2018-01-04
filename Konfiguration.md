@@ -5,7 +5,11 @@ Es empfiehlt sich, zunächst die Vorbereitungen am Smarthome-System vorzunehmen 
 
 Beim Anlegen der Spannung blink die blaue (Sonoff) / grüne (HVIO) LED ca. 4 Sekunden lang schnell.
 
-Wird während dieser Zeit der weiße Taster gedrückt, wechselt die LED zu einem dauerhaften Leuchten.
+Wird während dieser Zeit 
+- beim Sonoff Dual (R2) der weiße Taster 
+- beim HVIO der Taster 2
+
+gedrückt, wechselt die LED zu einem dauerhaften Leuchten.
 
 Der Konfigurationsmodus ist jetzt aktiv.
 
