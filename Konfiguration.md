@@ -3,13 +3,16 @@ Um den Sonoff Dual oder HVIO mit dem WLAN sowie dem Smarthome-System zu verbinde
 **Tipp:**
 Es empfiehlt sich, zunächst die Vorbereitungen am Smarthome-System vorzunehmen (HomeMatic oder Loxone), um alle Konfigurationsparameter im Gerät festlegen zu können.
 
-Beim Anlegen der Spannung blink die blaue (Sonoff) / grüne (HVIO) LED ca. 4 Sekunden lang schnell.
+Beim Anlegen der Spannung blinkt die blaue (nur Sonoff Dual, **nicht** beim R2!) / grüne (HVIO) LED ca. 4 Sekunden lang schnell.
 
 Wird während dieser Zeit 
-- beim Sonoff Dual (R2) der weiße Taster 
+- beim Sonoff Dual der weiße Taster 
 - beim HVIO der Taster 2
 
 gedrückt, wechselt die LED zu einem dauerhaften Leuchten.
+
+**Sonoff Dual R2:**
+Weißen Gehäusetaster beim Anlegen der Spannung gedrückt halte. Die blaue LED leuchtet dauerhaft.
 
 Der Konfigurationsmodus ist jetzt aktiv.
 
